@@ -1,0 +1,433 @@
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    /usr/bin/pg_ctl -D /var/lib/postgresql/data -l logfile start
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+waiting for server to start.... done
+server started
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/init-scripts
+
+/usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/migrate.sh
+DO
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00-schema.sql
+CREATE ROLE
+REVOKE
+CREATE SCHEMA
+CREATE FUNCTION
+REVOKE
+GRANT
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000000-initial-schema.sql
+CREATE PUBLICATION
+ALTER ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT ROLE
+CREATE SCHEMA
+CREATE EXTENSION
+CREATE EXTENSION
+DO
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+GRANT
+ALTER ROLE
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER ROLE
+ALTER ROLE
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000001-auth-schema.sql
+CREATE SCHEMA
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+COMMENT
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+COMMENT
+CREATE TABLE
+COMMENT
+CREATE TABLE
+CREATE INDEX
+COMMENT
+CREATE TABLE
+COMMENT
+INSERT 0 7
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+GRANT
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+ALTER ROLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000002-storage-schema.sql
+CREATE SCHEMA
+GRANT
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE TABLE
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+ALTER ROLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER FUNCTION
+ALTER FUNCTION
+ALTER FUNCTION
+ALTER FUNCTION
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000003-post-setup.sql
+ALTER ROLE
+ALTER ROLE
+CREATE FUNCTION
+CREATE EVENT TRIGGER
+COMMENT
+CREATE FUNCTION
+COMMENT
+DO
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/98-webhooks.sql
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/99-jwt.sql
+ALTER DATABASE
+ALTER DATABASE
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/99-roles.sql
+ALTER ROLE
+ALTER ROLE
+ALTER ROLE
+psql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:4: ERROR:  role "supabase_functions_admin" does not exist
+
+PostgreSQL Database directory appears to contain a database; Skipping initialization
+
+172.20.0.2 2026-03-23 05:01:08.074 UTC [43] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:10.859 UTC [59] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:10.862 UTC [58] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:13.020 UTC [68] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:13.240 UTC [72] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.12 2026-03-23 05:01:13.933 UTC [82] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.12 2026-03-23 05:01:13.933 UTC [82] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.7 2026-03-23 05:01:17.217 UTC [93] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:17.217 UTC [92] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.378 UTC [94] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.378 UTC [98] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.378 UTC [100] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.379 UTC [102] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.379 UTC [103] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.379 UTC [97] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.379 UTC [99] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.380 UTC [96] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.382 UTC [101] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:17.386 UTC [95] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.9 2026-03-23 05:01:17.492 UTC [104] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.9 2026-03-23 05:01:17.492 UTC [104] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:01:18.753 UTC [111] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:18.837 UTC [115] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:18.976 UTC [118] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:18.995 UTC [119] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:19.012 UTC [120] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:19.683 UTC [122] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:19.925 UTC [123] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:19.987 UTC [124] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:20.129 UTC [125] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:20.139 UTC [126] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:20.157 UTC [127] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:01:20.157 UTC [127] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:01:20.298 UTC [128] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:20.362 UTC [129] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:21.359 UTC [130] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:22.121 UTC [134] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:22.385 UTC [135] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:22.648 UTC [136] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:22.701 UTC [137] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:22.751 UTC [138] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:22.910 UTC [139] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:01:22.910 UTC [139] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.7 2026-03-23 05:01:23.392 UTC [141] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:23.392 UTC [140] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:23.517 UTC [142] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:25.207 UTC [151] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:25.306 UTC [152] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:25.879 UTC [155] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:26.167 UTC [159] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:01:26.167 UTC [159] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:01:26.894 UTC [160] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:27.187 UTC [161] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:27.498 UTC [162] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:27.507 UTC [163] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:27.668 UTC [164] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:27.911 UTC [165] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:28.869 UTC [166] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:29.037 UTC [174] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:29.645 UTC [175] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:29.645 UTC [176] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:30.272 UTC [177] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:01:30.272 UTC [177] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.7 2026-03-23 05:01:33.798 UTC [178] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:33.974 UTC [179] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:34.990 UTC [180] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:35.012 UTC [181] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:36.751 UTC [185] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.9 2026-03-23 05:01:39.065 UTC [193] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.9 2026-03-23 05:01:39.065 UTC [193] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.7 2026-03-23 05:01:39.387 UTC [195] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:39.387 UTC [194] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:40.481 UTC [197] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:40.481 UTC [196] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:40.652 UTC [198] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:42.106 UTC [201] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:42.403 UTC [209] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:42.733 UTC [210] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:42.802 UTC [211] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:44.730 UTC [213] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:46.965 UTC [215] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:46.965 UTC [214] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:47.696 UTC [223] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:48.404 UTC [224] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.7 2026-03-23 05:01:48.404 UTC [224] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.8 2026-03-23 05:01:48.632 UTC [225] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:49.598 UTC [226] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:49.828 UTC [227] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:01:51.521 UTC [231] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:56.069 UTC [239] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:56.069 UTC [240] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [243] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [242] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [244] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [245] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [241] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.107 UTC [246] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.109 UTC [250] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.109 UTC [248] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.109 UTC [249] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:57.111 UTC [247] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:58.390 UTC [258] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:58.408 UTC [259] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:58.663 UTC [260] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:58.680 UTC [261] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:01:58.841 UTC [262] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:58.961 UTC [263] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.237 UTC [264] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.321 UTC [265] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.718 UTC [266] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.839 UTC [267] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.845 UTC [268] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:01:59.965 UTC [269] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:00.112 UTC [270] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:00.692 UTC [271] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:01.232 UTC [272] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:01.938 UTC [273] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:02.355 UTC [274] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:02.584 UTC [275] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:02.659 UTC [282] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:04.721 UTC [284] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:02:06.886 UTC [285] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:02:06.886 UTC [285] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:02:07.981 UTC [286] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:08.382 UTC [287] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:08.640 UTC [288] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:08.964 UTC [289] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:09.849 UTC [290] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:10.054 UTC [291] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:11.403 UTC [303] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:11.412 UTC [302] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:11.412 UTC [301] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:11.578 UTC [304] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:12.714 UTC [305] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:13.996 UTC [307] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:14.221 UTC [308] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:14.345 UTC [309] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:15.099 UTC [310] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:15.383 UTC [311] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:15.428 UTC [312] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:15.926 UTC [313] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:19.853 UTC [322] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:19.853 UTC [323] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:21.162 UTC [334] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:22.334 UTC [335] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:24.408 UTC [336] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:26.933 UTC [344] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:29.891 UTC [346] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:29.891 UTC [345] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:31.114 UTC [347] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:31.398 UTC [355] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:32.442 UTC [356] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:02:34.222 UTC [357] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.8 2026-03-23 05:02:35.387 UTC [358] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.8 2026-03-23 05:02:35.387 UTC [358] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:02:37.860 UTC [375] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [370] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [374] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [368] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [376] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [367] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [373] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.860 UTC [372] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.863 UTC [371] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:37.864 UTC [369] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:40.900 UTC [377] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:40.959 UTC [378] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.072 UTC [379] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.381 UTC [380] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.559 UTC [381] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.590 UTC [382] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.824 UTC [383] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:41.935 UTC [384] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:42.089 UTC [385] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:42.279 UTC [386] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:42.450 UTC [387] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:43.421 UTC [388] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:43.453 UTC [389] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:43.925 UTC [390] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:44.246 UTC [391] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.031 UTC [399] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.199 UTC [400] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.254 UTC [401] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.330 UTC [402] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.516 UTC [403] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.595 UTC [404] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:45.848 UTC [405] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:47.504 UTC [406] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:48.789 UTC [407] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:49.254 UTC [408] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:50.035 UTC [416] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:50.819 UTC [417] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:50.989 UTC [418] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:51.381 UTC [419] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:52.313 UTC [420] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:54.618 UTC [421] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:54.712 UTC [423] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:59.238 UTC [433] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:02:59.238 UTC [432] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:01.058 UTC [441] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:02.239 UTC [442] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:04.391 UTC [443] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:04.391 UTC [444] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+[local] 2026-03-23 05:03:04.521 UTC [452] postgres@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:05.243 UTC [460] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:05.446 UTC [461] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:06.843 UTC [464] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:06.923 UTC [465] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:07.928 UTC [466] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:09.341 UTC [467] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [483] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [481] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [484] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [488] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [482] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.290 UTC [489] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.291 UTC [485] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.292 UTC [487] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.295 UTC [490] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:18.296 UTC [486] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:19.812 UTC [495] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:19.925 UTC [496] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:19.989 UTC [497] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.181 UTC [499] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.586 UTC [500] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.799 UTC [501] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.812 UTC [502] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.955 UTC [503] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:20.981 UTC [504] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:21.281 UTC [505] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:22.001 UTC [506] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:22.170 UTC [507] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:22.929 UTC [508] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:23.538 UTC [516] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:23.620 UTC [517] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:23.915 UTC [518] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:24.300 UTC [519] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:24.397 UTC [520] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:25.677 UTC [521] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:25.847 UTC [522] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:26.517 UTC [523] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:27.527 UTC [524] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:28.396 UTC [525] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:29.019 UTC [533] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:29.636 UTC [534] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:30.181 UTC [536] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:31.175 UTC [537] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:32.504 UTC [538] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:33.838 UTC [546] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.7 2026-03-23 05:03:35.271 UTC [547] supabase_storage_admin@postgres FATAL:  password authentication failed for user "supabase_storage_admin"
+172.20.0.7 2026-03-23 05:03:35.271 UTC [547] supabase_storage_admin@postgres DETAIL:  User "supabase_storage_admin" has no password assigned.
+	Connection matched pg_hba.conf line 89: "host  all  all  172.16.0.0/12  scram-sha-256"
+172.20.0.2 2026-03-23 05:03:37.820 UTC [548] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:37.820 UTC [549] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:39.010 UTC [557] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:40.737 UTC [558] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 05:03:41.067 UTC [559] supabase_admin@_supabase FATAL:  database "_supabase" does not exist

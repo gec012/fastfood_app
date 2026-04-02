@@ -1,0 +1,336 @@
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+Success. You can now start the database server using:
+
+    /usr/bin/pg_ctl -D /var/lib/postgresql/data -l logfile start
+
+waiting for server to start.... done
+server started
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/init-scripts
+
+/usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/migrate.sh
+DO
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00-schema.sql
+CREATE ROLE
+REVOKE
+CREATE SCHEMA
+CREATE FUNCTION
+REVOKE
+GRANT
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000000-initial-schema.sql
+CREATE PUBLICATION
+ALTER ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT ROLE
+CREATE SCHEMA
+CREATE EXTENSION
+CREATE EXTENSION
+DO
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT ROLE
+GRANT
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+GRANT
+ALTER ROLE
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER ROLE
+ALTER ROLE
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000001-auth-schema.sql
+CREATE SCHEMA
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+COMMENT
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+COMMENT
+CREATE TABLE
+COMMENT
+CREATE TABLE
+CREATE INDEX
+COMMENT
+CREATE TABLE
+COMMENT
+INSERT 0 7
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+GRANT
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+ALTER ROLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000002-storage-schema.sql
+CREATE SCHEMA
+GRANT
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+ALTER DEFAULT PRIVILEGES
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE TABLE
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+ALTER ROLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER FUNCTION
+ALTER FUNCTION
+ALTER FUNCTION
+ALTER FUNCTION
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/00000000000003-post-setup.sql
+ALTER ROLE
+ALTER ROLE
+CREATE FUNCTION
+CREATE EVENT TRIGGER
+COMMENT
+CREATE FUNCTION
+COMMENT
+DO
+CREATE ROLE
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/98-webhooks.sql
+/docker-entrypoint-initdb.d/migrate.sh: running /docker-entrypoint-initdb.d/init-scripts/99-jwt.sql
+psql:/docker-entrypoint-initdb.d/init-scripts/99-jwt.sql:4: error: invalid command \app.settings.jwt_secret
+
+PostgreSQL Database directory appears to contain a database; Skipping initialization
+
+172.20.0.2 2026-03-23 04:55:49.977 UTC [36] supabase_admin@_supabase FATAL:  the database system is starting up
+172.20.0.2 2026-03-23 04:55:55.344 UTC [56] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.344 UTC [59] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.344 UTC [55] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.344 UTC [52] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.344 UTC [57] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.345 UTC [54] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.345 UTC [60] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.348 UTC [51] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.348 UTC [58] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:55.348 UTC [53] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:56.711 UTC [61] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:56.824 UTC [62] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:57.094 UTC [63] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:57.359 UTC [64] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:57.487 UTC [65] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:57.517 UTC [66] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:57.716 UTC [67] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:58.058 UTC [68] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:58.110 UTC [69] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:58.130 UTC [70] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:55:58.513 UTC [71] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:02.673 UTC [79] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:03.082 UTC [80] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:03.874 UTC [81] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:03.942 UTC [82] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:03.946 UTC [83] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:04.160 UTC [84] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:05.353 UTC [85] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:06.303 UTC [86] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:06.740 UTC [87] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:07.006 UTC [88] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:07.178 UTC [89] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:08.021 UTC [97] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:09.217 UTC [98] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:09.641 UTC [99] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:09.980 UTC [100] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:10.333 UTC [101] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:12.156 UTC [102] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:13.761 UTC [110] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:17.785 UTC [118] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:17.785 UTC [117] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:19.046 UTC [120] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:19.551 UTC [121] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:22.234 UTC [122] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:22.379 UTC [123] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:29.372 UTC [138] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [161] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [160] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [152] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [157] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [158] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [155] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.838 UTC [156] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.839 UTC [153] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.839 UTC [154] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:37.842 UTC [159] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:38.136 UTC [162] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.019 UTC [163] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.257 UTC [164] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.291 UTC [165] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.546 UTC [166] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.637 UTC [167] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:39.687 UTC [168] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:40.045 UTC [169] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:40.155 UTC [170] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:40.598 UTC [171] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:40.705 UTC [172] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:40.763 UTC [173] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:41.311 UTC [174] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:41.340 UTC [175] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:42.325 UTC [183] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:42.440 UTC [184] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:42.665 UTC [185] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:43.292 UTC [186] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:43.532 UTC [187] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:44.154 UTC [188] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:44.177 UTC [189] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:44.948 UTC [190] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:45.097 UTC [191] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:46.761 UTC [199] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:47.510 UTC [200] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:47.669 UTC [201] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:47.877 UTC [202] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:48.119 UTC [203] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:49.043 UTC [204] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:49.061 UTC [205] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:49.726 UTC [206] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:53.687 UTC [214] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:57.109 UTC [222] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:57.109 UTC [223] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:58.426 UTC [224] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:56:59.031 UTC [225] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:00.255 UTC [227] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:02.627 UTC [235] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:04.833 UTC [236] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:10.255 UTC [244] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [254] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [252] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [257] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [259] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [261] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [256] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [253] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.048 UTC [255] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.049 UTC [258] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:16.049 UTC [260] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.226 UTC [262] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.319 UTC [263] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.493 UTC [264] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.837 UTC [265] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.897 UTC [266] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:17.916 UTC [267] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:18.120 UTC [268] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:18.368 UTC [269] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:18.823 UTC [270] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:18.928 UTC [271] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:18.929 UTC [272] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:19.405 UTC [273] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:19.930 UTC [274] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:19.990 UTC [275] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:20.528 UTC [283] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:21.140 UTC [284] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:21.468 UTC [285] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:21.714 UTC [286] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:21.778 UTC [287] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:21.950 UTC [288] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:22.579 UTC [289] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:22.621 UTC [290] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:22.977 UTC [291] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:23.677 UTC [292] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:24.187 UTC [293] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:24.935 UTC [294] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:26.701 UTC [302] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:27.071 UTC [303] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:28.097 UTC [304] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:28.265 UTC [305] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:28.416 UTC [306] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:28.491 UTC [307] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:35.225 UTC [316] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:35.225 UTC [315] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:36.244 UTC [324] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:37.670 UTC [325] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:41.953 UTC [326] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:45.734 UTC [334] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:47.186 UTC [335] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [350] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [359] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [357] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [355] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [353] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [354] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.110 UTC [356] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.111 UTC [351] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.111 UTC [352] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:54.112 UTC [358] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:55.530 UTC [360] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:55.578 UTC [361] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:55.708 UTC [362] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:55.878 UTC [363] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:55.939 UTC [364] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:56.385 UTC [365] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:56.553 UTC [366] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:56.705 UTC [367] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:56.771 UTC [368] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:56.788 UTC [369] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:57.440 UTC [370] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:58.105 UTC [371] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:59.194 UTC [379] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:59.567 UTC [380] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:59.854 UTC [381] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:57:59.898 UTC [382] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:58:00.471 UTC [383] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:58:00.780 UTC [384] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:58:01.476 UTC [385] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
+172.20.0.2 2026-03-23 04:58:01.767 UTC [386] supabase_admin@_supabase FATAL:  database "_supabase" does not exist
